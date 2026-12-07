@@ -1,5 +1,11 @@
 # reglement-publish-service
 
+## 5.3.0
+
+### Minor Changes
+
+- [#23](https://github.com/lblod/reglement-publish-service/pull/23) [`7578bde`](https://github.com/lblod/reglement-publish-service/commit/7578bde06e6fbadecf5aca0de21912ddd597544a) Thanks [@kobemertens](https://github.com/kobemertens)! - Copy template info on publish
+
 ## 5.2.1
 
 ### Patch Changes
