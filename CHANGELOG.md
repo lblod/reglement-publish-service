@@ -1,5 +1,11 @@
 # reglement-publish-service
 
+## 5.3.1
+
+### Patch Changes
+
+- [`5fd58c3`](https://github.com/lblod/reglement-publish-service/commit/5fd58c3026a8ba310a9fca1c479c0c7752bc38e5) Thanks [@abeforgit](https://github.com/abeforgit)! - newer woodpecker syntax for changesets
+
 ## 5.3.0
 
 ### Minor Changes
